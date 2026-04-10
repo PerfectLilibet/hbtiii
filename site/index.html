@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HBTI（HipHop Type Indicator）</title>
+    <meta
+      name="description"
+      content="HBTI（HipHop Type Indicator）人格测试。做题仅供娱乐。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="container">
+        <a class="brand" href="./" aria-label="回到首页">
+          <span class="brand__logo">HBTI</span>
+          <span class="brand__sub">HipHop Type Indicator</span>
+        </a>
+
+        <nav class="topbar__nav">
+          <button class="linklike" type="button" data-action="restart">
+            重新测试
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero" data-view="home">
+        <div class="hero__card">
+          <h1>万众期待的HBTI来了！测测你是小镇还是永玄？</h1>
+          <p class="muted">
+            31 / 31 全选完才会放行。世界已经够乱了，起码把题做完整。
+          </p>
+          <p class="muted">仅供娱乐，切勿代入</p>
+
+          <div class="hero__actions">
+            <button class="btn btn--primary" type="button" data-action="start">
+              开始测试
+            </button>
+          </div>
+
+          <div class="fineprint">
+            本测试仅供娱乐，别拿它当诊断、面试、相亲、分手、招魂、算命或人生判决书。
+          </div>
+        </div>
+      </section>
+
+      <section class="test" data-view="test" hidden>
+        <div class="test__head">
+          <div class="progress">
+            <div class="progress__label">
+              <span data-role="answered">0</span> / <span data-role="total">31</span>
+            </div>
+            <div class="progress__bar" aria-hidden="true">
+              <div class="progress__fill" data-role="progress"></div>
+            </div>
+          </div>
+
+          <div class="test__gate muted" data-role="gate">
+            全选完才会放行。
+          </div>
+        </div>
+
+        <div class="card">
+          <ol class="q-list" data-role="questions"></ol>
+        </div>
+
+        <div class="test__actions">
+          <button class="btn" type="button" data-action="restart">清空重选</button>
+          <button class="btn btn--primary" type="button" data-action="submit" disabled>
+            提交并查看结果
+          </button>
+        </div>
+      </section>
+
+      <section class="result" data-view="result" hidden>
+        <div class="card">
+          <div class="result__top">
+            <div>
+              <div class="kicker">你的结果</div>
+              <h2 class="result__type" data-role="name">----</h2>
+              <div class="muted" data-role="desc"></div>
+            </div>
+
+            <div class="pill">
+              <div class="pill__label">匹配度</div>
+              <div class="pill__value"><span data-role="match">--</span>%</div>
+            </div>
+          </div>
+
+          <div class="result__body">
+            <div class="profile">
+              <img class="profile__img" data-role="img" alt="" />
+              <div class="profile__text">
+                <div class="profile__name" data-role="nameSub"></div>
+                <div class="profile__desc" data-role="descSub"></div>
+              </div>
+            </div>
+
+            <hr class="sep" />
+
+            <h3>人格画像</h3>
+            <div class="muted" data-role="personaLine"></div>
+
+            <hr class="sep" />
+
+            <h3>数值图表</h3>
+            <div class="dims" data-role="dims"></div>
+
+            <hr class="sep" />
+
+            <div class="tip card card--inner">
+              <div class="tip__title">如果你觉得 HBTI 做得不错，请投币</div>
+              <div class="tip__row">
+                <div class="muted">谢谢支持，功德+1（仅供娱乐）。</div>
+                <button class="btn btn--primary" type="button" data-action="support">
+                  打开收款码
+                </button>
+              </div>
+            </div>
+
+            <div class="footer-actions">
+              <button class="btn" type="button" data-action="restart">重新测试</button>
+              <button class="btn btn--ghost" type="button" data-action="copy">复制结果文案</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="muted tiny">仅供娱乐，切勿代入。</div>
+      </section>
+    </main>
+
+    <dialog class="modal" data-role="supportModal" aria-label="投币收款码">
+      <div class="modal__head">
+        <div class="modal__title">投币支持一下</div>
+        <button class="linklike" type="button" data-action="closeSupport">关闭</button>
+      </div>
+      <div class="modal__body">
+        <div class="qr-grid">
+          <div class="qr-card">
+            <div class="qr-title">收款码 1</div>
+            <img class="qr" src="./assets/收款码.png" alt="收款码 1" />
+          </div>
+          <div class="qr-card">
+            <div class="qr-title">收款码 2</div>
+            <img class="qr" src="./assets/收款码2.png" alt="收款码 2" />
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
